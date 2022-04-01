@@ -21,8 +21,8 @@ $ make tin
 # Troubleshooting
 Make sure you have the outlined versions of both Flex and Bison installed:</br>
 - Flex 2.6.4
-- Bison 3.5.1</br>
-If you run into any unforeseen issues, attempt to recreate the project to ensure that no errors where made,</br>
+- Bison 3.5.1  
+If you run into any unforeseen issues, attempt to recreate the project to ensure that no errors where made,
 if the issue persists, please contact a [contributor](https://github.com/aaf6aa/tin/graphs/contributors) about the problem or feel free to post it on the [Issue](https://github.com/aaf6aa/tin/issues) page  of the repository.
 
 
